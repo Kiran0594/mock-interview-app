@@ -1,0 +1,138 @@
+body {
+  background: linear-gradient(-45deg, #667eea, #b4e06d, #fce5f8, #2575fc);
+  background-size: 400% 400%;
+  animation: gradientBG 10s ease infinite;
+  font-family: 'Segoe UI', sans-serif;
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: #00c853 solid 2px;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+.card {
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+  border: 10px solid rgba(255,255,255,0.2);
+  transition: all 0.3s ease;
+  border: #00c853 solid 2px;
+  width: 100%;
+  max-width: 500px;
+}
+.card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 0 25px rgba(255,255,255,0.4);
+}
+
+.btn {
+  border-radius: 12px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border: #00c853 solid 2px;
+}
+.btn-primary {
+  background: linear-gradient(45deg, #00c6ff, #0072ff);
+  border: #00c853 solid 2px;
+}
+
+.btn-primary:hover {
+  box-shadow: 0 0 15px #00c6ff;
+  transform: scale(1.05);
+}
+
+.btn-success {
+  background: linear-gradient(45deg, #00ff9d, #00c853);
+  border: #00c853 solid 2px;
+}
+
+.btn-success:hover {
+  box-shadow: 0 0 15px #00ff9d;
+  transform: scale(1.05);
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: linear-gradient(45deg, #ff9a9e, #fad0c4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  color: white;
+  margin: 0 auto 10px;
+  box-shadow: 0 0 15px rgba(255,255,255,0.5);
+  border: #00c853 solid 2px;
+}
+
+.sticker {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  background: #ff4081;
+  color: white;
+  padding: 5px 10px;
+  font-size: 12px;
+  border-radius: 20px;
+  box-shadow: 0 0 10px rgba(255, 64, 129, 0.7);
+}
+
+.progress {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  transition: width 0.8s ease-in-out;
+  box-shadow: 0 0 10px rgba(0, 114, 255, 0.7);
+}
+
+.form-control, .form-select, textarea {
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.form-control:focus, textarea:focus {
+  box-shadow: 0 0 10px #6a11cb;
+}
+
+.btn-outline-primary {
+  border-radius: 10px;
+  transition: all 0.3s;
+}
+
+.btn-outline-primary:hover {
+  background: #0072ff;
+  color: white;
+  transform: scale(1.03);
+}
+
+h1, h2, h3 {
+  color: rgb(8, 8, 8);
+  text-shadow: 0 0 10px rgba(255,255,255,0.5);
+}
+.text-white {
+  color: rgb(10, 10, 10) !important;
+}
+.text-bla {
+  color: black !important;
+}
+
+@media (max-width: 768px) {
+  .card {
+    padding: 20px !important;
+  }
+}

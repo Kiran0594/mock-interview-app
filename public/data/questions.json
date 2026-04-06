@@ -1,0 +1,248 @@
+  {
+    "react": [
+    { "id": 1, "prompt": "What is React?", "options": ["Library","Framework","Language","Tool"], "answer": "Library" },
+    { "id": 2, "prompt": "Who developed React?", "options": ["Google","Facebook","Microsoft","Amazon"], "answer": "Facebook" },
+    { "id": 3, "prompt": "React is used for?", "options": ["Frontend","Backend","Database","AI"], "answer": "Frontend" },
+    { "id": 4, "prompt": "JSX stands for?", "options": ["JavaScript XML","Java Syntax","JSON XML","None"], "answer": "JavaScript XML" },
+    { "id": 5, "prompt": "State is?", "options": ["Data storage","UI","Function","None"], "answer": "Data storage" },
+    { "id": 6, "prompt": "Props are?", "options": ["Inputs","Outputs","Functions","None"], "answer": "Inputs" },
+    { "id": 7, "prompt": "Hook for state?", "options": ["useState","useEffect","useRef","None"], "answer": "useState" },
+    { "id": 8, "prompt": "React uses?", "options": ["Virtual DOM","Real DOM","No DOM","Both"], "answer": "Virtual DOM" },
+    { "id": 9, "prompt": "Component is?", "options": ["Reusable UI","DB","API","None"], "answer": "Reusable UI" },
+    { "id": 10, "prompt": "useEffect is for?", "options": ["Side effects","UI","Data","None"], "answer": "Side effects" }
+  ],
+
+  "java": [
+    { "id": 1, "prompt": "Java is?", "options": ["Language","OS","DB","None"], "answer": "Language" },
+    { "id": 2, "prompt": "Java is platform?", "options": ["Independent","Dependent","Both","None"], "answer": "Independent" },
+    { "id": 3, "prompt": "JVM stands for?", "options": ["Java Virtual Machine","Java Vendor Machine","None","Both"], "answer": "Java Virtual Machine" },
+    { "id": 4, "prompt": "Java supports?", "options": ["OOP","POP","None","Both"], "answer": "OOP" },
+    { "id": 5, "prompt": "Keyword for inheritance?", "options": ["extends","implements","import","None"], "answer": "extends" },
+    { "id": 6, "prompt": "Main method?", "options": ["public static void main","main()","start()","None"], "answer": "public static void main" },
+    { "id": 7, "prompt": "Java uses?", "options": ["Bytecode","Machine code","None","Both"], "answer": "Bytecode" },
+    { "id": 8, "prompt": "Exception handling uses?", "options": ["try-catch","if","loop","None"], "answer": "try-catch" },
+    { "id": 9, "prompt": "Interface is?", "options": ["Abstract","Class","Method","None"], "answer": "Abstract" },
+    { "id": 10, "prompt": "Garbage collection is?", "options": ["Memory management","UI","DB","None"], "answer": "Memory management" }
+  ],
+
+  "dbms": [
+    { "id": 1, "prompt": "DBMS stands for?", "options": ["Database Management System","None","Both","System"], "answer": "Database Management System" },
+    { "id": 2, "prompt": "Primary key is?", "options": ["Unique","Duplicate","Both","None"], "answer": "Unique" },
+    { "id": 3, "prompt": "SQL stands for?", "options": ["Structured Query Language","Simple Query","None","Both"], "answer": "Structured Query Language" },
+    { "id": 4, "prompt": "Normalization is?", "options": ["Reduce redundancy","Increase data","Delete data","None"], "answer": "Reduce redundancy" },
+    { "id": 5, "prompt": "Foreign key is?", "options": ["Reference key","Primary key","None","Both"], "answer": "Reference key" },
+    { "id": 6, "prompt": "DBMS type?", "options": ["Relational","Hierarchical","Network","All"], "answer": "All" },
+    { "id": 7, "prompt": "Join is?", "options": ["Combine tables","Delete tables","Update tables","None"], "answer": "Combine tables" },
+    { "id": 8, "prompt": "ACID stands for?", "options": ["Atomicity Consistency Isolation Durability","None","Both","System"], "answer": "Atomicity Consistency Isolation Durability" },
+    { "id": 9, "prompt": "Index is?", "options": ["Search tool","Table","Row","None"], "answer": "Search tool" },
+    { "id": 10, "prompt": "ER model?", "options": ["Entity Relationship","None","Both","System"], "answer": "Entity Relationship" }
+  ],
+
+  "python": [
+    { "id": 1, "prompt": "Python is?", "options": ["Language","DB","Tool","OS"], "answer": "Language" },
+    { "id": 2, "prompt": "Python is?", "options": ["Interpreted","Compiled","Both","None"], "answer": "Interpreted" },
+    { "id": 3, "prompt": "List is?", "options": ["Mutable","Immutable","Both","None"], "answer": "Mutable" },
+    { "id": 4, "prompt": "Tuple is?", "options": ["Immutable","Mutable","Both","None"], "answer": "Immutable" },
+    { "id": 5, "prompt": "Indentation is?", "options": ["Mandatory","Optional","None","Both"], "answer": "Mandatory" },
+    { "id": 6, "prompt": "Python supports?", "options": ["OOP","Functional","Procedural","All"], "answer": "All" },
+    { "id": 7, "prompt": "Function keyword?", "options": ["def","fun","function","None"], "answer": "def" },
+    { "id": 8, "prompt": "Dictionary stores?", "options": ["Key-value","Values","Keys","None"], "answer": "Key-value" },
+    { "id": 9, "prompt": "Lambda is?", "options": ["Anonymous function","Loop","Class","None"], "answer": "Anonymous function" },
+    { "id": 10, "prompt": "pip is?", "options": ["Package manager","Compiler","Interpreter","None"], "answer": "Package manager" }
+  ],
+
+  "dsa": [
+    { "id": 1, "prompt": "DSA means?", "options": ["Data Structures & Algorithms","None","Both","System"], "answer": "Data Structures & Algorithms" },
+    { "id": 2, "prompt": "Stack is?", "options": ["LIFO","FIFO","Both","None"], "answer": "LIFO" },
+    { "id": 3, "prompt": "Queue is?", "options": ["FIFO","LIFO","Both","None"], "answer": "FIFO" },
+    { "id": 4, "prompt": "Array is?", "options": ["Linear","Non-linear","Both","None"], "answer": "Linear" },
+    { "id": 5, "prompt": "Tree is?", "options": ["Non-linear","Linear","Both","None"], "answer": "Non-linear" },
+    { "id": 6, "prompt": "Binary search requires?", "options": ["Sorted array","Unsorted","None","Both"], "answer": "Sorted array" },
+    { "id": 7, "prompt": "Graph is?", "options": ["Nodes & edges","Array","List","None"], "answer": "Nodes & edges" },
+    { "id": 8, "prompt": "Complexity is?", "options": ["Performance measure","Memory","None","Both"], "answer": "Performance measure" },
+    { "id": 9, "prompt": "Recursion is?", "options": ["Function calling itself","Loop","None","Both"], "answer": "Function calling itself" },
+    { "id": 10, "prompt": "Heap is?", "options": ["Tree","Graph","Array","None"], "answer": "Tree" }
+  ],
+
+  "ai": [
+    { "id": 1, "prompt": "AI stands for?", "options": ["Artificial Intelligence","Auto Input","None","Both"], "answer": "Artificial Intelligence" },
+    { "id": 2, "prompt": "AI is used in?", "options": ["Automation","Gaming","Healthcare","All"], "answer": "All" },
+    { "id": 3, "prompt": "ML is subset of?", "options": ["AI","DBMS","OS","None"], "answer": "AI" },
+    { "id": 4, "prompt": "Supervised learning?", "options": ["With labels","Without labels","Both","None"], "answer": "With labels" },
+    { "id": 5, "prompt": "Unsupervised?", "options": ["No labels","Labels","Both","None"], "answer": "No labels" },
+    { "id": 6, "prompt": "Neural network inspired by?", "options": ["Brain","CPU","Memory","None"], "answer": "Brain" },
+    { "id": 7, "prompt": "Deep learning uses?", "options": ["Neural networks","DB","OS","None"], "answer": "Neural networks" },
+    { "id": 8, "prompt": "AI goal?", "options": ["Simulate intelligence","Store data","None","Both"], "answer": "Simulate intelligence" },
+    { "id": 9, "prompt": "NLP stands for?", "options": ["Natural Language Processing","None","Both","System"], "answer": "Natural Language Processing" },
+    { "id": 10, "prompt": "AI agent is?", "options": ["Perceives & acts","Stores data","None","Both"], "answer": "Perceives & acts" }
+  ],
+
+  "blockchain": [
+    { "id": 1, "prompt": "Blockchain is?", "options": ["Distributed ledger","DB","Language","None"], "answer": "Distributed ledger" },
+    { "id": 2, "prompt": "Block contains?", "options": ["Transactions","Code","Images","None"], "answer": "Transactions" },
+    { "id": 3, "prompt": "Bitcoin uses?", "options": ["Blockchain","DBMS","AI","None"], "answer": "Blockchain" },
+    { "id": 4, "prompt": "Smart contract is?", "options": ["Self executing","Manual","None","Both"], "answer": "Self executing" },
+    { "id": 5, "prompt": "Hash is?", "options": ["Unique code","Key","Value","None"], "answer": "Unique code" },
+    { "id": 6, "prompt": "Blockchain is?", "options": ["Decentralized","Centralized","Both","None"], "answer": "Decentralized" },
+    { "id": 7, "prompt": "Node is?", "options": ["Participant","Server","Client","None"], "answer": "Participant" },
+    { "id": 8, "prompt": "Mining is?", "options": ["Validation","Storage","None","Both"], "answer": "Validation" },
+    { "id": 9, "prompt": "Ethereum supports?", "options": ["Smart contracts","DB","OS","None"], "answer": "Smart contracts" },
+    { "id": 10, "prompt": "Ledger is?", "options": ["Record","File","System","None"], "answer": "Record" }
+  ],
+  "angular": [
+    { "id": 1, "prompt": "Angular is?", "options": ["Framework","Library","Language","DB"], "answer": "Framework" },
+    { "id": 2, "prompt": "Developed by?", "options": ["Google","Facebook","Microsoft","Amazon"], "answer": "Google" },
+    { "id": 3, "prompt": "Language used?", "options": ["TypeScript","Java","Python","C++"], "answer": "TypeScript" },
+    { "id": 4, "prompt": "Component is?", "options": ["UI block","DB","API","None"], "answer": "UI block" },
+    { "id": 5, "prompt": "Directive is?", "options": ["Instruction","Loop","Function","None"], "answer": "Instruction" },
+    { "id": 6, "prompt": "ngModel is used for?", "options": ["Binding","Routing","API","None"], "answer": "Binding" },
+    { "id": 7, "prompt": "Angular CLI is?", "options": ["Tool","DB","API","None"], "answer": "Tool" },
+    { "id": 8, "prompt": "Service is?", "options": ["Reusable logic","UI","DB","None"], "answer": "Reusable logic" },
+    { "id": 9, "prompt": "Routing is?", "options": ["Navigation","DB","UI","None"], "answer": "Navigation" },
+    { "id": 10, "prompt": "Pipe is?", "options": ["Transform data","Store data","Delete data","None"], "answer": "Transform data" }
+  ],
+
+  "nodejs": [
+    { "id": 1, "prompt": "NodeJS is?", "options": ["Runtime","Library","Framework","DB"], "answer": "Runtime" },
+    { "id": 2, "prompt": "Built on?", "options": ["V8 Engine","JVM","Python","None"], "answer": "V8 Engine" },
+    { "id": 3, "prompt": "NodeJS is?", "options": ["Event-driven","Blocking","Both","None"], "answer": "Event-driven" },
+    { "id": 4, "prompt": "npm is?", "options": ["Package manager","Compiler","DB","None"], "answer": "Package manager" },
+    { "id": 5, "prompt": "fs module is for?", "options": ["File system","Network","DB","None"], "answer": "File system" },
+    { "id": 6, "prompt": "http module?", "options": ["Server","Client","Both","None"], "answer": "Server" },
+    { "id": 7, "prompt": "NodeJS supports?", "options": ["JS","Python","Java","None"], "answer": "JS" },
+    { "id": 8, "prompt": "Express used with?", "options": ["NodeJS","Angular","React","None"], "answer": "NodeJS" },
+    { "id": 9, "prompt": "Callback is?", "options": ["Function","Loop","Variable","None"], "answer": "Function" },
+    { "id": 10, "prompt": "REPL is?", "options": ["Shell","Compiler","DB","None"], "answer": "Shell" }
+  ],
+
+  "expressjs": [
+    { "id": 1, "prompt": "ExpressJS is?", "options": ["Framework","Library","Language","DB"], "answer": "Framework" },
+    { "id": 2, "prompt": "Used with?", "options": ["NodeJS","React","Angular","None"], "answer": "NodeJS" },
+    { "id": 3, "prompt": "Middleware is?", "options": ["Function","Loop","Variable","None"], "answer": "Function" },
+    { "id": 4, "prompt": "Routing handles?", "options": ["Requests","DB","UI","None"], "answer": "Requests" },
+    { "id": 5, "prompt": "app.get is?", "options": ["GET request","POST","PUT","None"], "answer": "GET request" },
+    { "id": 6, "prompt": "app.post is?", "options": ["POST request","GET","PUT","None"], "answer": "POST request" },
+    { "id": 7, "prompt": "JSON middleware?", "options": ["Body parser","Router","None","Both"], "answer": "Body parser" },
+    { "id": 8, "prompt": "Express is?", "options": ["Minimal","Heavy","None","Both"], "answer": "Minimal" },
+    { "id": 9, "prompt": "res.send?", "options": ["Response","Request","DB","None"], "answer": "Response" },
+    { "id": 10, "prompt": "app.listen?", "options": ["Start server","Stop","Pause","None"], "answer": "Start server" }
+  ],
+
+  "mongodb": [
+    { "id": 1, "prompt": "MongoDB is?", "options": ["NoSQL DB","SQL DB","Language","None"], "answer": "NoSQL DB" },
+    { "id": 2, "prompt": "Stores data as?", "options": ["Documents","Tables","Rows","None"], "answer": "Documents" },
+    { "id": 3, "prompt": "Format used?", "options": ["BSON","XML","CSV","None"], "answer": "BSON" },
+    { "id": 4, "prompt": "Collection is?", "options": ["Group of docs","Table","Row","None"], "answer": "Group of docs" },
+    { "id": 5, "prompt": "find() is?", "options": ["Query","Insert","Delete","None"], "answer": "Query" },
+    { "id": 6, "prompt": "insertOne?", "options": ["Insert","Update","Delete","None"], "answer": "Insert" },
+    { "id": 7, "prompt": "updateOne?", "options": ["Update","Insert","Delete","None"], "answer": "Update" },
+    { "id": 8, "prompt": "deleteOne?", "options": ["Delete","Insert","Update","None"], "answer": "Delete" },
+    { "id": 9, "prompt": "Index is?", "options": ["Faster search","Storage","None","Both"], "answer": "Faster search" },
+    { "id": 10, "prompt": "MongoDB is?", "options": ["Flexible schema","Rigid","None","Both"], "answer": "Flexible schema" }
+  ],
+
+  "sql": [
+    { "id": 1, "prompt": "SQL is?", "options": ["Query language","Programming","DB","None"], "answer": "Query language" },
+    { "id": 2, "prompt": "SELECT is?", "options": ["Read","Write","Delete","None"], "answer": "Read" },
+    { "id": 3, "prompt": "INSERT is?", "options": ["Add data","Delete","Update","None"], "answer": "Add data" },
+    { "id": 4, "prompt": "UPDATE is?", "options": ["Modify","Add","Delete","None"], "answer": "Modify" },
+    { "id": 5, "prompt": "DELETE is?", "options": ["Remove","Add","Update","None"], "answer": "Remove" },
+    { "id": 6, "prompt": "WHERE is?", "options": ["Filter","Sort","Join","None"], "answer": "Filter" },
+    { "id": 7, "prompt": "JOIN is?", "options": ["Combine tables","Delete","Insert","None"], "answer": "Combine tables" },
+    { "id": 8, "prompt": "Primary key?", "options": ["Unique","Duplicate","None","Both"], "answer": "Unique" },
+    { "id": 9, "prompt": "Group by?", "options": ["Grouping","Sorting","Delete","None"], "answer": "Grouping" },
+    { "id": 10, "prompt": "Order by?", "options": ["Sorting","Grouping","None","Both"], "answer": "Sorting" }
+  ],
+
+  "bigdata": [
+    { "id": 1, "prompt": "Big Data is?", "options": ["Large data","Small data","None","Both"], "answer": "Large data" },
+    { "id": 2, "prompt": "3Vs?", "options": ["Volume Velocity Variety","None","Both","System"], "answer": "Volume Velocity Variety" },
+    { "id": 3, "prompt": "Hadoop is?", "options": ["Framework","DB","Language","None"], "answer": "Framework" },
+    { "id": 4, "prompt": "HDFS is?", "options": ["Storage","Compute","None","Both"], "answer": "Storage" },
+    { "id": 5, "prompt": "MapReduce is?", "options": ["Processing","Storage","None","Both"], "answer": "Processing" },
+    { "id": 6, "prompt": "Spark is?", "options": ["Fast processing","DB","None","Both"], "answer": "Fast processing" },
+    { "id": 7, "prompt": "Data lake?", "options": ["Raw storage","Processed","None","Both"], "answer": "Raw storage" },
+    { "id": 8, "prompt": "NoSQL used in?", "options": ["Big Data","Small data","None","Both"], "answer": "Big Data" },
+    { "id": 9, "prompt": "ETL?", "options": ["Extract Transform Load","None","Both","System"], "answer": "Extract Transform Load" },
+    { "id": 10, "prompt": "Cluster?", "options": ["Group of nodes","Single node","None","Both"], "answer": "Group of nodes" }
+  ],
+
+  "devops": [
+    { "id": 1, "prompt": "DevOps is?", "options": ["Culture","Language","DB","None"], "answer": "Culture" },
+    { "id": 2, "prompt": "CI/CD?", "options": ["Automation","Manual","None","Both"], "answer": "Automation" },
+    { "id": 3, "prompt": "Git is?", "options": ["Version control","DB","None","Both"], "answer": "Version control" },
+    { "id": 4, "prompt": "Jenkins?", "options": ["CI tool","DB","None","Both"], "answer": "CI tool" },
+    { "id": 5, "prompt": "Docker?", "options": ["Container","VM","None","Both"], "answer": "Container" },
+    { "id": 6, "prompt": "Kubernetes?", "options": ["Orchestration","DB","None","Both"], "answer": "Orchestration" },
+    { "id": 7, "prompt": "Pipeline?", "options": ["Workflow","DB","None","Both"], "answer": "Workflow" },
+    { "id": 8, "prompt": "Automation?", "options": ["Reduce manual","Increase manual","None","Both"], "answer": "Reduce manual" },
+    { "id": 9, "prompt": "Monitoring?", "options": ["Track system","Delete data","None","Both"], "answer": "Track system" },
+    { "id": 10, "prompt": "Infrastructure as code?", "options": ["Automation","Manual","None","Both"], "answer": "Automation" }
+  ],
+
+  "uiux": [
+    { "id": 1, "prompt": "UI means?", "options": ["User Interface","None","Both","System"], "answer": "User Interface" },
+    { "id": 2, "prompt": "UX means?", "options": ["User Experience","None","Both","System"], "answer": "User Experience" },
+    { "id": 3, "prompt": "Wireframe?", "options": ["Layout","Code","DB","None"], "answer": "Layout" },
+    { "id": 4, "prompt": "Prototype?", "options": ["Model","DB","None","Both"], "answer": "Model" },
+    { "id": 5, "prompt": "Usability?", "options": ["Ease of use","Hard use","None","Both"], "answer": "Ease of use" },
+    { "id": 6, "prompt": "Color theory?", "options": ["Design","Code","None","Both"], "answer": "Design" },
+    { "id": 7, "prompt": "Typography?", "options": ["Fonts","Code","None","Both"], "answer": "Fonts" },
+    { "id": 8, "prompt": "User research?", "options": ["Understand users","Ignore users","None","Both"], "answer": "Understand users" },
+    { "id": 9, "prompt": "Interaction design?", "options": ["User flow","DB","None","Both"], "answer": "User flow" },
+    { "id": 10, "prompt": "Accessibility?", "options": ["Inclusive design","Exclusive","None","Both"], "answer": "Inclusive design" }
+  ],
+
+  "aws": [
+    { "id": 1, "prompt": "AWS is?", "options": ["Cloud","OS","DB","None"], "answer": "Cloud" },
+    { "id": 2, "prompt": "EC2?", "options": ["Compute","Storage","DB","None"], "answer": "Compute" },
+    { "id": 3, "prompt": "S3?", "options": ["Storage","Compute","DB","None"], "answer": "Storage" },
+    { "id": 4, "prompt": "RDS?", "options": ["Database","Storage","None","Both"], "answer": "Database" },
+    { "id": 5, "prompt": "Lambda?", "options": ["Serverless","Server","None","Both"], "answer": "Serverless" },
+    { "id": 6, "prompt": "IAM?", "options": ["Security","Compute","None","Both"], "answer": "Security" },
+    { "id": 7, "prompt": "CloudFront?", "options": ["CDN","DB","None","Both"], "answer": "CDN" },
+    { "id": 8, "prompt": "VPC?", "options": ["Network","Storage","None","Both"], "answer": "Network" },
+    { "id": 9, "prompt": "Elastic Beanstalk?", "options": ["Deployment","DB","None","Both"], "answer": "Deployment" },
+    { "id": 10, "prompt": "EBS?", "options": ["Storage","Compute","None","Both"], "answer": "Storage" }
+  ],
+
+  "docker": [
+    { "id": 1, "prompt": "Docker is?", "options": ["Container","VM","None","Both"], "answer": "Container" },
+    { "id": 2, "prompt": "Image?", "options": ["Template","Container","None","Both"], "answer": "Template" },
+    { "id": 3, "prompt": "Container?", "options": ["Instance","Image","None","Both"], "answer": "Instance" },
+    { "id": 4, "prompt": "Dockerfile?", "options": ["Script","DB","None","Both"], "answer": "Script" },
+    { "id": 5, "prompt": "Build?", "options": ["Create image","Run","None","Both"], "answer": "Create image" },
+    { "id": 6, "prompt": "Run?", "options": ["Start container","Stop","None","Both"], "answer": "Start container" },
+    { "id": 7, "prompt": "Volume?", "options": ["Storage","Compute","None","Both"], "answer": "Storage" },
+    { "id": 8, "prompt": "Registry?", "options": ["Store images","DB","None","Both"], "answer": "Store images" },
+    { "id": 9, "prompt": "Docker Hub?", "options": ["Registry","DB","None","Both"], "answer": "Registry" },
+    { "id": 10, "prompt": "Isolation?", "options": ["Separate apps","Merge","None","Both"], "answer": "Separate apps" }
+  ],
+
+  "kubernetes": [
+    { "id": 1, "prompt": "Kubernetes is?", "options": ["Orchestration","DB","Language","None"], "answer": "Orchestration" },
+    { "id": 2, "prompt": "Pod?", "options": ["Small unit","Container","None","Both"], "answer": "Small unit" },
+    { "id": 3, "prompt": "Node?", "options": ["Machine","Pod","None","Both"], "answer": "Machine" },
+    { "id": 4, "prompt": "Cluster?", "options": ["Group","Single","None","Both"], "answer": "Group" },
+    { "id": 5, "prompt": "Service?", "options": ["Expose app","Hide","None","Both"], "answer": "Expose app" },
+    { "id": 6, "prompt": "Deployment?", "options": ["Manage pods","DB","None","Both"], "answer": "Manage pods" },
+    { "id": 7, "prompt": "Scaling?", "options": ["Increase pods","Decrease","None","Both"], "answer": "Increase pods" },
+    { "id": 8, "prompt": "kubectl?", "options": ["CLI tool","DB","None","Both"], "answer": "CLI tool" },
+    { "id": 9, "prompt": "Namespace?", "options": ["Isolation","Merge","None","Both"], "answer": "Isolation" },
+    { "id": 10, "prompt": "ConfigMap?", "options": ["Config storage","DB","None","Both"], "answer": "Config storage" }
+  ],
+
+  "typescript": [
+    { "id": 1, "prompt": "TypeScript is?", "options": ["Superset of JS","Language","DB","None"], "answer": "Superset of JS" },
+    { "id": 2, "prompt": "Adds?", "options": ["Types","Loops","DB","None"], "answer": "Types" },
+    { "id": 3, "prompt": "Compiled to?", "options": ["JavaScript","Python","Java","None"], "answer": "JavaScript" },
+    { "id": 4, "prompt": "Interface?", "options": ["Structure","Class","None","Both"], "answer": "Structure" },
+    { "id": 5, "prompt": "Enum?", "options": ["Constants","Variables","None","Both"], "answer": "Constants" },
+    { "id": 6, "prompt": "Type safety?", "options": ["Yes","No","None","Both"], "answer": "Yes" },
+    { "id": 7, "prompt": "tsc?", "options": ["Compiler","Interpreter","None","Both"], "answer": "Compiler" },
+    { "id": 8, "prompt": "Any type?", "options": ["Flexible","Strict","None","Both"], "answer": "Flexible" },
+    { "id": 9, "prompt": "Strict mode?", "options": ["More safety","Less","None","Both"], "answer": "More safety" },
+    { "id": 10, "prompt": "Used with?", "options": ["Angular","React","Both","None"], "answer": "Both" }
+  ]
+
+}
